@@ -10,4 +10,14 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://caseyknipt.nl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://caseyknipt.nl/en/"/>
   </url>
+  <url>
+    <loc>https://caseyknipt.nl/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caseyknipt.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caseyknipt.nl/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://caseyknipt.nl/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://caseyknipt.nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caseyknipt.nl/en/privacy/"/>
+  </url>
 </urlset>
